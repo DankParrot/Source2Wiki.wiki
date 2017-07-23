@@ -29,6 +29,11 @@
 - env_cubemap_box
 - env_combined_light_probe_volume
 
+[Removed Light Entities](Removed-Light-Entities)
+- light_sky
+- light_ambient
+- light_ambientocclusion
+
 `markup_volumes.fgd` (Core)
 - markup_volume
 - markup_volume_tagged
