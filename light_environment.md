@@ -1,4 +1,4 @@
-Formerly light_directional, part of the VR forward lighting system, eventually replaced the old light_environment.
+Formerly light_directional, part of the VR forward lighting system, eventually renamed to replace the old light_environment entity.
 
 ![](http://i.imgur.com/74UcNIE.png)
 
