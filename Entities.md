@@ -6,7 +6,7 @@
 - point_clientui_world_text_panel
 - info_spawngroup_landmark
 - [env_sky](env_sky)
-- func_shatterglass
+- [func_shatterglass](func_shatterglass)
 - point_player_speak
 - ...
 
