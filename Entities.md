@@ -22,9 +22,9 @@
 `lights.fgd` (Core)
 - [light_spot](light_spot)
 - [light_omni](light_omni)
-- light_importance_volume
-- lightmap_resolution_volume
-- env_light_probe_volume
+- [light_importance_volume](light_importance_volume)
+- [lightmap_resolution_volume](lightmap_resolution_volume)
+- [env_light_probe_volume](env_light_probe_volume)
 - env_cubemap
 - env_cubemap_box
 - env_combined_light_probe_volume
