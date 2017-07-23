@@ -4,6 +4,7 @@
 - point_clientui_dialog
 - point_clientui_world_panel
 - point_clientui_world_text_panel
+- info_world_layer
 - info_spawngroup_landmark
 - [env_sky](env_sky)
 - [func_shatterglass](func_shatterglass)
