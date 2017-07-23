@@ -1,0 +1,1 @@
+![](http://cdn.akamai.steamstatic.com/steamcommunity/public/images/clans/5519564/f2146a094792b0d0d11857e30bd7320e2cbdf3f8.png)
