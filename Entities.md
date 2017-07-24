@@ -18,7 +18,7 @@
 - [light_environment](light_environment)
 - [light_irradvolume](light_irradvolume)
 - env_world_lighting
-- env_time_of_day
+- [env_time_of_day](env_time_of_day)
 
 `lights.fgd` (Core)
 - [light_spot](light_spot)
