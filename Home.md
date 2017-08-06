@@ -1,1 +1,1 @@
-Welcome to the Source2Wiki wiki!
+Welcome to the Source 2 wiki!
