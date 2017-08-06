@@ -12,6 +12,7 @@ particles/combine_tech/combine_barrier_interact.vpcf
 INTERACTION_ENERGYGUN_TO_BATTERY
 ```
 
+### Strings
 
 ```
 CHLVRPropGlove
