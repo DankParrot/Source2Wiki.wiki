@@ -1,6 +1,6 @@
 Almost all of these strings are probably from around 2015-2017, most were retrieved from Robot Repair. Some of these later found their way into Destinations as well.
 
-### Entities (hl3.txt leak of FGD file help info from Dota 2)
+### Entities ([hl3.txt](https://github.com/SteamDatabase/GameTracking/blob/0dd82bbf7db9c0bde3f045e337544eeeb7038595/373301/game/core/tools/help/fgd/hl3.txt) leak of FGD file help info from Dota 2)
 - item_generic
 - prop_zipline
 - shared_procedural_spawn_template_info
@@ -34,6 +34,7 @@ Almost all of these strings are probably from around 2015-2017, most were retrie
 - logic_player_volume_tracker
 
 ### CPP Paths
+Extracted from the oldest public version of Robot Repair.
 ```
 c:\buildslave\vrgdc2015_staging_win64\build\src\game\server\hl2\weapon_spygrenade.cpp
 c:\buildslave\vrgdc2015_staging_win64\build\src\game\server\hl2\weapon_stunstick.cpp
@@ -85,7 +86,7 @@ c:\buildslave\vrgdc2015_staging_win64\build\src\game\client\hl3\c_point_quest_go
 ### Other Leaks
 
 
-source1import_txtmap.txt
+source1import_txtmap.txt - found in Destinations
 ```
 "models\headcrab.mdl"
 {
@@ -95,7 +96,7 @@ source1import_txtmap.txt
 }
 ```
 
-hl3_usermessages.proto
+hl3_usermessages.proto - likely found in Destinations
 ```protobuf
 enum HL3UserMessageIds {
 	UM_Geiger = 300;
@@ -122,6 +123,9 @@ message CUserMessageDamage {
 ```
 
 ### Convars and Commands
+
+Extracted from the oldest public version of Robot Repair.
+
 ```
 Name						Value		Flags
 ---------------------------------------------------------------------
@@ -138,5 +142,6 @@ sv_crowbar_zipline				0		game
 ```
 
 ### Sources
+- [hl3.txt](https://github.com/SteamDatabase/GameTracking/blob/0dd82bbf7db9c0bde3f045e337544eeeb7038595/373301/game/core/tools/help/fgd/hl3.txt)
 - [Robot Repair server.dll Strings](https://pastebin.com/F0gzEeDD)
 - [Robot Repair clinent.dll Strings](https://pastebin.com/EAEx4ArP)
