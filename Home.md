@@ -1,6 +1,6 @@
 Welcome to the Source 2 wiki!
 
-# Links
+## Links
 * [Home](https://github.com/DankParrot/Source2Wiki/wiki)
 ### Engine 
 * [Entities](Entities)
