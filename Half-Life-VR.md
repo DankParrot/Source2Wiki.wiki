@@ -73,6 +73,16 @@ Convars Related to HLVR
 | hlvr_pickup_maxmass | 35    |
 | hlvr_use_pucks      | 0     |
 
+### AI Related Changes
+
+INLOWCOVER
+IN_WALL_COVER
+FindExplicitCoverNode: %s has no nearest node! Origin(%f %f %f)
+FindExplicitCoverNode: Found more than %d cover nodes in radius %f, stopping short.
+Tactical: Wall Cover Both
+Tactical: Wall Cover Right
+Tactical: Wall Cover Left
+
 Sources:
 * [Analysis of Leaks](https://docs.google.com/document/d/1NBFrn0ClFbtljjquOGxEc6FqPlUGxOpbqsSr5G0rtPs/edit)
 * [Deleted Strings](https://pastebin.com/u38Thd1Z) (Feb 18 2017)
