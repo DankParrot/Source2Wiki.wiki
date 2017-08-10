@@ -66,7 +66,30 @@ vr_teleport_nearby_enemy_modifier
 vr_teleport_nearby_enemy_distance 128
 ```
 
-###Convars Related to HLVR
+### Weapon Interaction System
+```
+vr_interact_clip
+prevent_interaction_t
+CInteractionManager
+vr_interaction_debug
+vr_interaction_dist_search
+vr_interaction_dist_start
+vr_interact_clip
+attach
+hlvr_weaponmodule_
+vr_interaction_dist_break
+vr_interaction_anglediff
+vr_interaction_deltaspeed
+m_bSelfInteractionRequirementMet
+m_bInteractionsDisabled
+m_bAllInteractionsDisabled
+m_vecPreventionEntities
+module_attach
+INTERACTION_ENERGYGUN_TO_WEAPONMODULE
+INTERACTION_ENERGYGUN_TO_GRENADE
+```
+
+### Convars Related to HLVR
 
 | Command Name        | Value |
 |---------------------|-------|
