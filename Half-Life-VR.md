@@ -143,7 +143,8 @@ ACT_ZOMBIE_TRIP
 | hlvr_use_pucks      | 0     |
 
 
-Sources:
+
+### Sources:
 * [Analysis of Leaks](https://docs.google.com/document/d/1NBFrn0ClFbtljjquOGxEc6FqPlUGxOpbqsSr5G0rtPs/edit)
 * [Deleted Strings](https://pastebin.com/u38Thd1Z) (Feb 18 2017)
 * [HLVR Strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit)
