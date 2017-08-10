@@ -1,5 +1,16 @@
 See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
 
+### Entities
+[point_player_speak](https://github.com/DankParrot/Source2Wiki/wiki/point_player_speak)
+Func_combine_barrier
+Item_hlvr_prop_battery
+Item_hlvr_weapon_crowbar
+Item_hlvr_weapon_energygun
+Item_hlvr_weapon_pistol
+Item_hlvr_grenade_frag
+Item_hlvr_prop_battery
+Func_hlvr_nav_markup
+
 ### Recent Strings
 
 ```
@@ -81,13 +92,6 @@ INTERACTION_ENERGYGUN_TO_WEAPONMODULE
 INTERACTION_ENERGYGUN_TO_GRENADE
 ```
 
-### Convars Related to HLVR
-
-| Command Name        | Value |
-|---------------------|-------|
-| hlvr_pickup_maxmass | 35    |
-| hlvr_use_pucks      | 0     |
-
 ### AI Related Changes
 ```
 INLOWCOVER
@@ -127,6 +131,14 @@ ACT_HEADCRAB_SPIT
 ACT_GRABBITYGLOVES_PULL
 ACT_HEADCRAB_SMOKE_BOMB
 ```
+
+### Convars Related to HLVR
+
+| Command Name        | Value |
+|---------------------|-------|
+| hlvr_pickup_maxmass | 35    |
+| hlvr_use_pucks      | 0     |
+
 
 Sources:
 * [Analysis of Leaks](https://docs.google.com/document/d/1NBFrn0ClFbtljjquOGxEc6FqPlUGxOpbqsSr5G0rtPs/edit)
