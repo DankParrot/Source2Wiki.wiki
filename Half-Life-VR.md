@@ -1,15 +1,15 @@
 See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
 
 ### Entities
-[point_player_speak](https://github.com/DankParrot/Source2Wiki/wiki/point_player_speak)
-Func_combine_barrier
-Item_hlvr_prop_battery
-Item_hlvr_weapon_crowbar
-Item_hlvr_weapon_energygun
-Item_hlvr_weapon_pistol
-Item_hlvr_grenade_frag
-Item_hlvr_prop_battery
-Func_hlvr_nav_markup
+* [point_player_speak](https://github.com/DankParrot/Source2Wiki/wiki/point_player_speak)
+* Func_combine_barrier
+* Item_hlvr_prop_battery
+* Item_hlvr_weapon_crowbar
+* Item_hlvr_weapon_energygun
+* Item_hlvr_weapon_pistol
+* Item_hlvr_grenade_frag
+* Item_hlvr_prop_battery
+* Func_hlvr_nav_markup
 
 ### Recent Strings
 
