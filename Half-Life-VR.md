@@ -66,7 +66,7 @@ vr_teleport_nearby_enemy_modifier
 vr_teleport_nearby_enemy_distance 128
 ```
 
-Convars Related to HLVR
+###Convars Related to HLVR
 
 | Command Name        | Value |
 |---------------------|-------|
@@ -74,7 +74,7 @@ Convars Related to HLVR
 | hlvr_use_pucks      | 0     |
 
 ### AI Related Changes
-
+```
 INLOWCOVER
 IN_WALL_COVER
 FindExplicitCoverNode: %s has no nearest node! Origin(%f %f %f)
@@ -82,6 +82,7 @@ FindExplicitCoverNode: Found more than %d cover nodes in radius %f, stopping sho
 Tactical: Wall Cover Both
 Tactical: Wall Cover Right
 Tactical: Wall Cover Left
+```
 
 Sources:
 * [Analysis of Leaks](https://docs.google.com/document/d/1NBFrn0ClFbtljjquOGxEc6FqPlUGxOpbqsSr5G0rtPs/edit)
