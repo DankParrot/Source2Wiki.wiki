@@ -10,6 +10,8 @@ See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJ
 * Item_hlvr_grenade_frag
 * Item_hlvr_prop_battery
 * Func_hlvr_nav_markup
+* (Under prop_physics_override) 16777216: "Important Grabbity Glove target." : 0  **Added May 9**
+
 
 ### Recent Strings
 
@@ -58,6 +60,7 @@ hlvr_weapon_pistol
 prop_hlvr_weapon_pistol_clip
 hlvr_weaponmodule_
 item_hlvr_grenade_
+item_hlvr_grenade_frag **Added May 9**
 
 
 vr_teleport_recharge_speed
@@ -90,6 +93,13 @@ m_vecPreventionEntities
 module_attach
 INTERACTION_ENERGYGUN_TO_WEAPONMODULE
 INTERACTION_ENERGYGUN_TO_GRENADE
+INTERACTION_GRENADE_TO_SHOTGUN
+INTERACTION_CLIP_TO_ENERGYGUN
+INTERACTION_CLIP_TO_RAPIDFIRE
+INTERACTION_CLIP_TO_SHOTGUN
+INTERACTION_MULTICLIP_TO_SHOTGUN
+INTERACTION_LARGE_CLIP_TO_ENERGYGUN
+INTERACTION_SPEEDLOADER_TO_SHOTGUN
 ```
 
 ### AI Related Changes
@@ -133,7 +143,12 @@ ACT_GRABBITYGLOVES_PULL
 ACT_HEADCRAB_SMOKE_BOMB
 ACT_ZOMBIE_LUNGE
 ACT_ZOMBIE_TRIP
+ACT_VR_PISTOL_LONG_CLIP_IN_CHAMBERED
+ACT_VR_PISTOL_LONG_CLIP_IN_SLIDE_BACK
+ACT_VR_SHOTGUN_SLIDE_BACK
+ACT_VR_SHOTGUN_SLIDE_FORWARD
 ```
+
 
 ### Convars Related to HLVR
 
