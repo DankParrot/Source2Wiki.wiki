@@ -49,7 +49,8 @@ CHLVRPropFlashlight
 C_HLVR_TeleportController
 C_HLVRPropTripmine
 C_HL_VR_Player
-
+m_bHasGrabbityGloves
+m_bGrabbityGlovesEnabled
 models/weapons/vr_flashlight/vr_flashlight.vmdl
 models/hands/vr_glove_right.vmdl
 models/hands/vr_glove_left.vmdl
@@ -70,8 +71,7 @@ prop_hlvr_weapon_pistol_clip
 hlvr_weaponmodule_
 item_hlvr_grenade_
 item_hlvr_grenade_frag **Added May 9**
-
-
+vr_controller_grabbity_gun_forward_pull
 vr_teleport_recharge_speed
 vr_teleport_fixed_cost
 vr_teleport_energy_cost_multiplier  2 
@@ -79,6 +79,15 @@ vr_teleport_cheap_teleport_modifier
 vr_teleport_cheap_teleport_distance 64
 vr_teleport_nearby_enemy_modifier
 vr_teleport_nearby_enemy_distance 128
+vr_stealth_decay
+vr_stealth_idle_decay
+vr_stealth_idle_spot_time_max
+vr_stealth_idle_spot_time_min
+vr_stealth_spot_dist_max
+vr_stealth_spot_dist_min
+vr_stealth_spot_time_max
+vr_stealth_spot_time_min
+vr_stealth_teleport_forcepeek_time
 ```
 
 ### Weapon Interaction System
