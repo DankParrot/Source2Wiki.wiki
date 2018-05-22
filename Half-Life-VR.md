@@ -16,6 +16,7 @@ See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJ
 * prop_hlvr_weapon_rapidfire_clip
 * prop_hlvr_weapon_shotgun_clip
 * prop_hlvr_weapon_shotgun_shellgroup
+* prop_hlvr_weapon_shotgun_speedloader
 * func_hlvr_nav_markup
 * 64 : "Enable motion on Physcannon grab (This also applies to the HLVR hand interaction)" : 0
 * (Under prop_physics_override) 16777216: "Important Grabbity Glove target." : 0  **Added May 9**
