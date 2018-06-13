@@ -1,26 +1,26 @@
 See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
 
 ### 13 Jun 18
-AE_PASSENGER_PHYSICS_PUSH
-AE_VORTIGAUNT_START_HURT_GLOW
-AE_VORTIGAUNT_ZAP_POWERUP
-AE_VORTIGAUNT_ZAP_SHOOT
-AE_VORTIGAUNT_START_HEAL_GLOW
-AE_ZOMBIE_TOGGLE_HEAD
-AE_ZOMBIE_POPHEADCRAB
-AE_BLIND_ZOMBIE_SNIFF
-AE_MELEE_DAMAGE
-uniform_burst
-Volumetric Fog Support
-ACT_VR_PISTOL_LONG_CLIP_IN_CHAMBERED
-ACT_VR_PISTOL_LONG_CLIP_IN_SLIDE_BACK
-ACT_VR_PISTOL_LOW_KICK
-ACT_VR_PISTOL_BURST_TOGGLE
-CLASS_XEN_FOLIAGE
-break_uniform_burst
-particles/weapon_fx/muzzleflash_smgs.vpcf
-prop_hlvr_weapon_energygun_clip_large
-vr_interact_mag
+* AE_PASSENGER_PHYSICS_PUSH
+* AE_VORTIGAUNT_START_HURT_GLOW
+* AE_VORTIGAUNT_ZAP_POWERUP
+* AE_VORTIGAUNT_ZAP_SHOOT
+* AE_VORTIGAUNT_START_HEAL_GLOW
+* AE_ZOMBIE_TOGGLE_HEAD
+* AE_ZOMBIE_POPHEADCRAB
+* AE_BLIND_ZOMBIE_SNIFF
+* AE_MELEE_DAMAGE
+* uniform_burst
+* Volumetric Fog Support
+* ACT_VR_PISTOL_LONG_CLIP_IN_CHAMBERED
+* ACT_VR_PISTOL_LONG_CLIP_IN_SLIDE_BACK
+* ACT_VR_PISTOL_LOW_KICK
+* ACT_VR_PISTOL_BURST_TOGGLE
+* CLASS_XEN_FOLIAGE
+* break_uniform_burst
+* particles/weapon_fx/muzzleflash_smgs.vpcf
+* prop_hlvr_weapon_energygun_clip_large
+* vr_interact_mag
 
 
 ### Entities
