@@ -21,6 +21,8 @@ See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJ
 * particles/weapon_fx/muzzleflash_smgs.vpcf
 * prop_hlvr_weapon_energygun_clip_large
 * vr_interact_mag
+* physgun_interactions
+
 
 
 ### Entities
