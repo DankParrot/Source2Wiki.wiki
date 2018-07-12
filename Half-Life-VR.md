@@ -1,5 +1,19 @@
 See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
 
+### 12 Jul 18
+
+https://raw.githubusercontent.com/SteamDatabase/GameTracking-Dota2/8e92ed4112b29398c03d77e6ca04d98e6ee23c51/game/core/tools/images/common/imported_asset.png
++		9 : "Particle Snow"
++		10 : "Particle Xen Particulate"
++		11 : "Particle Dust Motes"
++PRECIPITATION_TYPE_PARTICLEXENSPORES
++PRECIPITATION_TYPE_DUSTMOTES
++particles/rain_fx/xen_spore_precipitation.vpcf
++particles/rain_fx/xen_spore_precipitation_outer.vpcf
++particles/rain_fx/dust_motes_precipitation.vpcf
++particles/rain_fx/dust_motes_precipitation_outer.vpcf
+
+
 ### 13 Jun 18
 * AE_PASSENGER_PHYSICS_PUSH
 * AE_VORTIGAUNT_START_HURT_GLOW
