@@ -14,6 +14,7 @@ https://raw.githubusercontent.com/SteamDatabase/GameTracking-Dota2/8e92ed4112b29
 +particles/rain_fx/dust_motes_precipitation_outer.vpcf
 CMarkupVolumeTagged_AI_HLVR
 CMarkupVolumeTagged_AI_HLVR::CEntityInstanceEntityClass
+Interactive debris
 
 ### 13 Jun 18
 * AE_PASSENGER_PHYSICS_PUSH
