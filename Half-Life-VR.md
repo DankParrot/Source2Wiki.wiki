@@ -1,6 +1,6 @@
 See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
 
-### 27 Jun 18
+### 27 Jul 18
 
 Unknown creature "zombie reviver". matches with the previous findings. a creature that un-ragdolls creatures and sends them off to fight 
 
