@@ -15,6 +15,7 @@ https://raw.githubusercontent.com/SteamDatabase/GameTracking-Dota2/8e92ed4112b29
 CMarkupVolumeTagged_AI_HLVR
 CMarkupVolumeTagged_AI_HLVR::CEntityInstanceEntityClass
 Interactive debris
+ai_markup_hlvr
 
 ### 13 Jun 18
 * AE_PASSENGER_PHYSICS_PUSH
