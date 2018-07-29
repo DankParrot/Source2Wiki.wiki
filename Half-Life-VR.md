@@ -1,3 +1,6 @@
+![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
+
+
 See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
 
 ### 27 Jul 18
