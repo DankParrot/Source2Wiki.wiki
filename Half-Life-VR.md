@@ -1,5 +1,11 @@
 See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
 
+### 27 Jun 18
+
+Unknown creature "reviver"
+particles/creatures/reviver/reviver_nz_elec_dangerzone.vpcf
+
+
 ### 12 Jul 18
 
 https://raw.githubusercontent.com/SteamDatabase/GameTracking-Dota2/8e92ed4112b29398c03d77e6ca04d98e6ee23c51/game/core/tools/images/common/imported_asset.png
