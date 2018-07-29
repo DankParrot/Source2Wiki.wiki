@@ -5,6 +5,7 @@ See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJ
 Unknown creature "zombie reviver". matches with the previous findings. a creature that un-ragdolls creatures and sends them off to fight 
 
 Zombie_Revived.ElectricalBuzzLoop
+
 particles/creatures/reviver/reviver_nz_elec_dangerzone.vpcf
 
 
