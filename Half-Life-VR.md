@@ -1,8 +1,6 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
 
-See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
-
 ### 27 Jul 18
 
 Unknown creature "zombie reviver". matches with the previous findings. a creature that un-ragdolls creatures and sends them off to fight 
@@ -231,7 +229,7 @@ ACT_VR_SHOTGUN_TRIGGER_SQUEEZE
 | hlvr_pickup_maxmass | 35    |
 | hlvr_use_pucks      | 0     |
 
-
+See this [list of strings](https://docs.google.com/document/d/1u0kjwvtrAXTK5IFrJUDqv15z9KWUDvIMKVeaU_aQkwk/edit) as well.
 
 ### Sources:
 * [Analysis of Leaks](https://docs.google.com/document/d/1NBFrn0ClFbtljjquOGxEc6FqPlUGxOpbqsSr5G0rtPs/edit)
