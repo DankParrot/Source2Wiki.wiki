@@ -13,6 +13,7 @@ Since reviver has been explicitly referenced I will track the mechanics related 
 
 
 ACT_VR_PISTOL_BURST_ATTACK
+
 particles/rain_fx/dust_motes_precipitation.vpcf
 
 
