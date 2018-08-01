@@ -1,5 +1,20 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
+### 1 Aug 18
+
+Since reviver has been explicitly referenced I will track the mechanics related to it. 
+
+`	spawnasragdoll(choices) [ group="NPC Properties" ] : "Spawn as Temp Ragdoll" : 0 : "Specifies if the NPC will spawn as a temporary ragdoll and the behavior after becoming a ragdoll." =`
+	`[`
+		`0 : "Disabled"`
+		`1 : "Ragdoll and get up when settled"`
+		`2 : "Ragdoll and remain ragdoll"`
+	`]`
+
+
+ACT_VR_PISTOL_BURST_ATTACK
+particles/rain_fx/dust_motes_precipitation.vpcf
+
 
 ### 27 Jul 18
 
