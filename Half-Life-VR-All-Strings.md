@@ -35,8 +35,8 @@ prop_vr_hand
 prop_vr_tracked_object
 xen_plant
 ```
-## Classes
-(insert explanation that makes sense here)
+## Entity Classes
+Every entity classname (above) has a corresponding C++ class attached to it.
 
 Server
 ```
@@ -57,7 +57,7 @@ CMarkupVolumeTagged_AI_HLVR
 CMarkupVolumeTagged_AI_HLVR::CEntityInstanceEntityClass
 CMarkupVolumeTagged_NavHLVR
 ```
-Client
+Clientside-only Classes:
 ```
 C_HLVRPropTripmine
 C_HLVR_TeleportController
@@ -193,8 +193,8 @@ Console Errors
 FindExplicitCoverNode: %s has no nearest node! Origin(%f %f %f)
 FindExplicitCoverNode: Found more than %d cover nodes in radius %f, stopping short.
 ```
-## Enums (Enumerations)
-Used in C++ to represent an option in a Struct.
+## Enums
+Usually used to represent a series of choices.
 ```
 CLASS_XEN_FOLIAGE
 INLOWCOVER
@@ -213,7 +213,7 @@ PRECIPITATION_TYPE_DUSTMOTES
 PRECIPITATION_TYPE_PARTICLEXENSPORES
 ```
 ## Member Variables
-Used in C++ to represent a number that can be changed.
+Properties of classes.
 
 Boolean Values (0 or 1)
 ```
@@ -236,7 +236,7 @@ m_vecPreventionEntities
 m_vecTwoHandedThrowVelocity
 ```
 ## Structs (Data Structures)
-Used in C++ to group multiple elements under one name in a table.
+
 ```
 prevent_interaction_t
 ```
