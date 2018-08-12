@@ -57,7 +57,7 @@ CMarkupVolumeTagged_AI_HLVR
 CMarkupVolumeTagged_AI_HLVR::CEntityInstanceEntityClass
 CMarkupVolumeTagged_NavHLVR
 ```
-Clientside-only Classes:
+Client
 ```
 C_HLVRPropTripmine
 C_HLVR_TeleportController
@@ -96,6 +96,8 @@ func_precipitation
 ```
 BasePropPhysics
 ```
+auto_convert_back_from_debris(boolean) [ group="Physics Properties" ] : "Auto Convert back from Debris" : "1" : "If set, this prop will automatically convert back to interactive debris after coming to rest as Debris."
+
 64 : "Enable motion on Physcannon grab (This also applies to the HLVR hand interaction)" : 0
 
 16777216: "Important Grabbity Glove target." : 0
@@ -188,15 +190,34 @@ Volumetric Fog Support
 Interactive debris
 13055: Enable to always show the training light for the gravity glove
 ```
-Console Errors
+Console Text
 ```
 FindExplicitCoverNode: %s has no nearest node! Origin(%f %f %f)
 FindExplicitCoverNode: Found more than %d cover nodes in radius %f, stopping short.
+WayPoint Distance
+WayPoint Distance %short %__float128
+WayPoint Distance %short %short
+WayPoint Distance Condition
+WayPoint Facing %short %__float128
+WayPoint Facing Condition
+WayPoint Goal Condition
+WayPoint Heading %short %__float128
+WayPoint Heading Condition
+WayPoint Movement Condition
+WayPoint is Goal
+WayPointDirection
+WayPointFacing
+WayPointFacingDirection
+WayPointHeading
 ```
 ## Enums
 Usually used to represent a series of choices.
 ```
 CLASS_XEN_FOLIAGE
+COLLISION_GROUP_PROPS
+COLLISION_GROUP_PROPS_VR_INTERACTIVE_DEBRIS
+COLLISION_GROUP_PROPS_VR_DEBRIS
+COLLISION_GROUP_DEBRIS
 INLOWCOVER
 INTERACTION_CLIP_TO_ENERGYGUN
 INTERACTION_CLIP_TO_RAPIDFIRE
@@ -209,6 +230,7 @@ INTERACTION_LARGE_CLIP_TO_ENERGYGUN
 INTERACTION_MULTICLIP_TO_SHOTGUN
 INTERACTION_SPEEDLOADER_TO_SHOTGUN
 IN_WALL_COVER
+OTHER
 PRECIPITATION_TYPE_DUSTMOTES
 PRECIPITATION_TYPE_PARTICLEXENSPORES
 ```
@@ -229,7 +251,7 @@ Floating Point Values (12.345)
 m_flCarryMass
 m_flTwoHandedThrowTime
 ```
-(insert explanation that makes sense here)
+
 ```
 m_vRagdollPoint
 m_vecPreventionEntities
@@ -240,18 +262,46 @@ m_vecTwoHandedThrowVelocity
 ```
 prevent_interaction_t
 ```
-## Console Variables & Commands
-Typed into the Console to change the behavior of the game. (A blank "Default Value" either means non-applicable or unknown)
+## Miscellaneous
 
-Command Name | Default Value
---- | ---
+```
 attach
+barrier_size
 break_uniform_burst
-hlvr_pickup_maxmass | 35
-hlvr_use_pucks | 0
 module_attach
 physgun_interactions
 uniform_burst
+```
+```
+b_aiinterrupt_flinch
+b_animate_death
+b_animate_explosive_death
+b_melee
+b_melee2
+b_noninterrupt_flinch_autoclear
+b_ragdoll_recovery
+b_ranged_attack
+b_reload
+b_wake_angry
+b_walking
+e_aiinterrupt_flinch_location
+e_noninterrupt_flinch_location
+e_ragdoll_recovery_direction
+```
+Launch Arguments
+```
+-rr_allow_reload
+```
+## Console Variables & Commands
+Typed into the Console to change the behavior of the game. (A blank "Default Value" either means non-applicable or unknown)
+
+Command Name | Default Value | Help Text
+--- | --- | ---
+ai_melee_radial_flank_max_radius
+ai_show_hull_attacks | | Show AI hull traces for melee attacks. 1 = show them for attacks, 2 = show them for tests.
+hlvr_pickup_maxmass | 35
+hlvr_use_pucks | 0
+prop_debug_vr_collision | 0 | Highlights props based on their collision group: COLLISION_GROUP_PROPS(white), COLLISION_GROUP_PROPS_VR_INTERACTIVE_DEBRIS(green), COLLISION_GROUP_PROPS_VR_DEBRIS(red), COLLISION_GROUP_DEBRIS(grey), OTHER(blue)
 vr_align_to_grabline
 vr_controller_grabbity_gun_forward_pull
 vr_controller_held_left
