@@ -297,6 +297,7 @@ Typed into the Console to change the behavior of the game. (A blank "Default Val
 Command Name | Default Value | Help Text
 --- | --- | ---
 ai_melee_radial_flank_max_radius
+crowbar_impact_damage_mass
 ai_show_hull_attacks | | Show AI hull traces for melee attacks. 1 = show them for attacks, 2 = show them for tests.
 hlvr_pickup_maxmass | 35
 hlvr_use_pucks | 0
