@@ -1,5 +1,14 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
+### 14 Aug 18
+
+* item_hlvr_clip_energygun
+* item_hlvr_clip_energygun_large
+* item_hlvr_clip_rapidfire
+* item_hlvr_clip_shotgun_shellgroup
+* item_hlvr_clip_shotgun_single
+* item_hlvr_clip_shotgun_speedloader
+
 ### 1 Aug 18
 
 Since reviver has been explicitly referenced I will track the mechanics related to it. 
