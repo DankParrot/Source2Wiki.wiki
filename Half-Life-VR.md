@@ -2,12 +2,7 @@
 
 ### 14 Aug 18
 
-* item_hlvr_clip_energygun
-* item_hlvr_clip_energygun_large
-* item_hlvr_clip_rapidfire
-* item_hlvr_clip_shotgun_shellgroup
-* item_hlvr_clip_shotgun_single
-* item_hlvr_clip_shotgun_speedloader
+placehiolder
 
 ### 1 Aug 18
 
