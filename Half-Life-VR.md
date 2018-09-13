@@ -2,7 +2,7 @@
 
 ### 14 Aug 18
 
-placehiolder
+* shatterglass_hit_tolerance
 
 ### 1 Aug 18
 
