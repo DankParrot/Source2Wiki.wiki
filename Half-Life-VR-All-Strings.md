@@ -14,8 +14,9 @@ hlvr_weapon_rapidfire
 hlvr_weapon_shotgun
 hlvr_weaponmodule_
 hlvr_weaponswitch_controller
-item_hlvr_grenade_
 item_hlvr_grenade_frag
+item_hlvr_grenade_stun_rapidfire
+item_hlvr_grenade_xen
 item_hlvr_prop_battery
 item_hlvr_prop_flashlight
 item_hlvr_weapon_crowbar
@@ -72,6 +73,7 @@ models/weapons/vr_flashlight/vr_flashlight.vmdl
 particles/combine_tech/combine_barrier.vpcf
 particles/combine_tech/combine_barrier_interact.vpcf
 particles/creatures/reviver/reviver_nz_elec_dangerzone.vpcf
+particles/rain_fx/directable_snow.vpcf
 particles/rain_fx/dust_motes_precipitation.vpcf
 particles/rain_fx/dust_motes_precipitation_outer.vpcf
 particles/rain_fx/xen_spore_precipitation.vpcf
@@ -127,6 +129,7 @@ output OnUnragdollFinished(void) : "This NPC just finished getting up after bein
 input BecomeRagdoll(void) : "This NPC will instantly become a ragdoll with ZERO force (just go limp). OnDeath, OnHalfHealth, etc. Outputs will **NOT** BE FIRED."
 input BecomeTemporaryRagdoll(float) : "Become a temporary ragdoll that then can be later unrgadolled."
 input StopTemporaryRagdoll(void) : "Rise from your grave."
+input StopTemporaryRagdollAndSetEnemy(string) : "Rise from your grave to attack an enemy. Animgraph NPCs will turn to face the enemy during their unragdoll. Parameter is the enemy, usually the !activator on the trigger that's firing this input."
 ```
 ## Animation Events
 Used in Valve engine games as flags to represent interaction between a character and the world.
@@ -222,6 +225,7 @@ COLLISION_GROUP_PROPS_VR_INTERACTIVE_DEBRIS
 COLLISION_GROUP_PROPS_VR_DEBRIS
 COLLISION_GROUP_DEBRIS
 INLOWCOVER
+INTERACTION_CHARGEDCLIP_TO_SHOTGUN
 INTERACTION_CLIP_TO_ENERGYGUN
 INTERACTION_CLIP_TO_RAPIDFIRE
 INTERACTION_CLIP_TO_SHOTGUN
@@ -232,6 +236,7 @@ INTERACTION_GRENADE_TO_SHOTGUN
 INTERACTION_LARGE_CLIP_TO_ENERGYGUN
 INTERACTION_MULTICLIP_TO_SHOTGUN
 INTERACTION_SPEEDLOADER_TO_SHOTGUN
+INTERACTION_XENGRENADE_TO_SHOTGUN
 IN_WALL_COVER
 PRECIPITATION_TYPE_DUSTMOTES
 PRECIPITATION_TYPE_PARTICLEXENSPORES
@@ -305,6 +310,7 @@ ai_show_hull_attacks | | Show AI hull traces for melee attacks. 1 = show them fo
 hlvr_pickup_maxmass | 35
 hlvr_use_pucks | 0
 prop_debug_vr_collision | 0 | Highlights props based on their collision group: COLLISION_GROUP_PROPS(white), COLLISION_GROUP_PROPS_VR_INTERACTIVE_DEBRIS(green), COLLISION_GROUP_PROPS_VR_DEBRIS(red), COLLISION_GROUP_DEBRIS(grey), OTHER(blue)
+r_hlvr_old_tonemapping_curve
 vr_align_to_grabline
 vr_controller_grabbity_gun_forward_pull
 vr_controller_held_left
