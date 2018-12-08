@@ -22,7 +22,7 @@ Missile.ShotDown
 particles/rain_fx/directable_snow.vpcf (?)
 
 
-input StopTemporaryRagdollAndSetEnemy(string) : "Rise from your grave to attack an enemy. Animgraph NPCs will turn to face the enemy during their unragdoll. Parameter is the enemy, usually the !activator on the trigger that's firing this input."
+`input StopTemporaryRagdollAndSetEnemy(string) : "Rise from your grave to attack an enemy. Animgraph NPCs will turn to face the enemy during their unragdoll. Parameter is the enemy, usually the !activator on the trigger that's firing this input."`
 
 
 ### 11 Nov 18 (Artifact)
