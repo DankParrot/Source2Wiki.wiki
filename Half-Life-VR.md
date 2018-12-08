@@ -1,5 +1,21 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
+### 8 Dec 18 (Dota 2 Major Engine Update)
+r_hlvr_old_tonemapping_curve
+
+
+item_hlvr_grenade_stun_rapidfire
+
+
+item_hlvr_grenade_xen
+
+
+INTERACTION_XENGRENADE_TO_SHOTGUN
+
+
+INTERACTION_CHARGEDCLIP_TO_SHOTGUN
+
+
 ### 11 Nov 18 (Artifact)
 
 ACT_VR_SHOTGUN_GRENADE_TWIST
