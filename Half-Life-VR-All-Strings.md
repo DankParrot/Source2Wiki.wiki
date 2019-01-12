@@ -295,9 +295,30 @@ e_aiinterrupt_flinch_location
 e_noninterrupt_flinch_location
 e_ragdoll_recovery_direction
 ```
+
 Launch Arguments
 ```
 -rr_allow_reload
+```
+dota 2 beta/game/core/tools/help/sndtool_help.txt
+
+2016/12/12
+```
+CHelpEntry
+{
+	string m_Id = "Stack hlvr_default_3d"
+	string m_FriendlyName = "HLVR Default 3D"
+	string m_TooltipOverride = "For basic positional sounds."
+	string m_HelpText = "Use this stack definition for all standard \"3d\" positional sounds."
+},
+```
+Artifact/game/core/resource/toolhelp_sndtool_english.txt
+
+2019/01/11
+```
+"Stack hlvr_default_3d"		"HLVR Default 3D"
+"Stack hlvr_default_3d:shorthelp"		"For basic positional sounds."
+"Stack hlvr_default_3d:help"		"Use this stack definition for all standard \"3d\" positional sounds."
 ```
 ## Console Variables & Commands
 Typed into the Console to change the behavior of the game. (A blank "Default Value" either means non-applicable or unknown)
