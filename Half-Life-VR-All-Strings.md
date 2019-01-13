@@ -90,31 +90,6 @@ Zombie_Revived.ElectricalBuzzLoop
 ## FGD Strings
 Options and other things found in Hammer Editor's entity list/usage files.
 
-func_precipitation
-```
-9 : "Particle Snow"
-10 : "Particle Xen Particulate"
-11 : "Particle Dust Motes"
-```
-BasePropPhysics
-```
-auto_convert_back_from_debris(boolean) [ group="Physics Properties" ] : "Auto Convert back from Debris" : "1" : "If set, this prop will automatically convert back to interactive debris after coming to rest as Debris."
-
-64 : "Enable motion on Physcannon grab (This also applies to the HLVR hand interaction)" : 0
-
-16777216: "Important Grabbity Glove target." : 0
-```
-point_player_speak
-```
-@PointClass base(Targetname, Parentname) = point_player_speak : "Used to force the HLVR player to speak"
-[
-	input SpeakConcept(string) : "Speak the desired concept. Optional string can be used to specify temp contexts for this speak (context1:value1)"
-	input AddContext(string) : "Adds context (context1:value1,context2:value2)."
-	input RemoveContext(string) : "Remove context (contextname)."
-	input ClearContext(void) : "Clear all context."
-	input SilencePlayer(bool): "Silence the player"
-]
-```
 BaseNPC
 ```
 spawnasragdoll(choices) [ group="NPC Properties" ] : "Spawn as Temp Ragdoll" : 0 : "Specifies if the NPC will spawn as a temporary ragdoll and the behavior after becoming a ragdoll." =
@@ -130,6 +105,35 @@ input BecomeRagdoll(void) : "This NPC will instantly become a ragdoll with ZERO 
 input BecomeTemporaryRagdoll(float) : "Become a temporary ragdoll that then can be later unrgadolled."
 input StopTemporaryRagdoll(void) : "Rise from your grave."
 input StopTemporaryRagdollAndSetEnemy(string) : "Rise from your grave to attack an enemy. Animgraph NPCs will turn to face the enemy during their unragdoll. Parameter is the enemy, usually the !activator on the trigger that's firing this input."
+```
+BasePropPhysics
+```
+auto_convert_back_from_debris(boolean) [ group="Physics Properties" ] : "Auto Convert back from Debris" : "1" : "If set, this prop will automatically convert back to interactive debris after coming to rest as Debris."
+
+64 : "Enable motion on Physcannon grab (This also applies to the HLVR hand interaction)" : 0
+
+16777216: "Important Grabbity Glove target." : 0
+```
+func_precipitation
+```
+9 : "Particle Snow"
+10 : "Particle Xen Particulate"
+11 : "Particle Dust Motes"
+```
+point_player_speak
+```
+@PointClass base(Targetname, Parentname) = point_player_speak : "Used to force the HLVR player to speak"
+[
+	input SpeakConcept(string) : "Speak the desired concept. Optional string can be used to specify temp contexts for this speak (context1:value1)"
+	input AddContext(string) : "Adds context (context1:value1,context2:value2)."
+	input RemoveContext(string) : "Remove context (contextname)."
+	input ClearContext(void) : "Clear all context."
+	input SilencePlayer(bool): "Silence the player"
+]
+```
+prop_physics
+```
+SilentToZombies(boolean) : "Silent To Zombies" : 0 : "Should this prop generate sounds that blind zombies can hear."
 ```
 ## Animation Events
 Used in Valve engine games as flags to represent interaction between a character and the world.
