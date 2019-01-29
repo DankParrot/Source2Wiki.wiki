@@ -67,6 +67,7 @@ C_HL_VR_Player
 ## Files
 Files that exist in the playable version of HLVR.
 ```
+materials/dev/combine_colorcorrection_lut_cs.vmat
 models/hands/vr_glove_left.vmdl
 models/hands/vr_glove_right.vmdl
 models/weapons/vr_flashlight/vr_flashlight.vmdl
@@ -359,6 +360,7 @@ hlvr_use_pucks | 0
 prop_debug_vr_collision | 0 | Highlights props based on their collision group: COLLISION_GROUP_PROPS(white), COLLISION_GROUP_PROPS_VR_INTERACTIVE_DEBRIS(green), COLLISION_GROUP_PROPS_VR_DEBRIS(red), COLLISION_GROUP_DEBRIS(grey), OTHER(blue)
 r_hlvr_old_tonemapping_curve
 vr_align_to_grabline
+vr_controller_gg_hold
 vr_controller_grabbity_gun_forward_pull
 vr_controller_held_left
 vr_gg_pickup_maxmass
@@ -374,6 +376,9 @@ vr_hand_pull_activationdot
 vr_hand_use_distance
 vr_hand_use_distance_fast
 vr_hand_use_sweep_radius
+vr_hand_velocity_window
+vr_handinfo_history_ignore_size
+vr_handinfo_history_size
 vr_interact_clip
 vr_interaction_anglediff
 vr_interaction_debug
@@ -399,5 +404,7 @@ vr_teleport_fixed_cost
 vr_teleport_nearby_enemy_distance | 128
 vr_teleport_nearby_enemy_modifier
 vr_teleport_recharge_speed
+vr_throw_calculation_debug
+vr_throw_velocity_type
 vr_two_handed_throw_interval
 vr_use_pucks
