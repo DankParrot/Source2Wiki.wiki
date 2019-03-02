@@ -14,6 +14,7 @@ hlvr_weapon_rapidfire
 hlvr_weapon_shotgun
 hlvr_weaponmodule_
 hlvr_weaponswitch_controller
+info_hlvr_toner_path_node
 item_hlvr_grenade_frag
 item_hlvr_grenade_stun_rapidfire
 item_hlvr_grenade_xen
