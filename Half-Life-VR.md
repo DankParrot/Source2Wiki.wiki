@@ -12,6 +12,8 @@ PRECIPITATION_TYPE_PARTICLEFLYINGEMBER
 
 hlvr_weapon_shotgun_prototype
 
+SPORE damage type
+
 ### 8 Dec 18 (Dota 2 Major Engine Update)
 r_hlvr_old_tonemapping_curve
 
