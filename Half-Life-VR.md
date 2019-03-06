@@ -1,5 +1,10 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
+### 6 Feb 19 (Dota 2)
+
+INTERACTION_CLIP_TO_SHOTGUN_PROTOTYPE
+INTERACTION_MULTICLIP_TO_SHOTGUN_PROTOTYPE
+
 ### 8 Dec 18 (Dota 2 Major Engine Update)
 r_hlvr_old_tonemapping_curve
 
