@@ -10,6 +10,8 @@ INTERACTION_MULTICLIP_TO_SHOTGUN_PROTOTYPE
 
 PRECIPITATION_TYPE_PARTICLEFLYINGEMBER
 
+hlvr_weapon_shotgun_prototype
+
 ### 8 Dec 18 (Dota 2 Major Engine Update)
 r_hlvr_old_tonemapping_curve
 
