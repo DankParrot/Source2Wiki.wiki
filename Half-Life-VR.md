@@ -1,6 +1,6 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
-### 6 Feb 19 (Dota 2)
+### 6 Mar 19 (Dota 2)
 
 INTERACTION_CLIP_TO_SHOTGUN_PROTOTYPE
 
