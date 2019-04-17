@@ -22,4 +22,5 @@
     autogen_irrads_softness(float) : "Soft Overlap of Auto-Generated Irradiance Volumes" : "256.0"
     autogen_irrads_fademindist(float) : "Start Fade Dist of Auto-Generated Irradiance Volumes" : "1024.0"
     autogen_irrads_fadeaxdist(float) : "End Fade Dist of Auto-Generated Irradiance Volumes" : "1536.0"
-]```
+]
+```
