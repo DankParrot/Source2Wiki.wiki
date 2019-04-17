@@ -17,7 +17,7 @@
 `lights_base.fgd` (Core)
 - [light_environment](light_environment)
 - [light_irradvolume](light_irradvolume)
-- env_world_lighting
+- [env_world_lighting](env_world_lighting)
 - [env_time_of_day](env_time_of_day)
 
 `lights.fgd` (Core)
