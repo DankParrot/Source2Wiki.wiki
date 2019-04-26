@@ -1,5 +1,7 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
+### **hlvr_weapon_crowbar**
+
 ### 6 Mar 19 (Dota 2)
 
 INTERACTION_CLIP_TO_SHOTGUN_PROTOTYPE
