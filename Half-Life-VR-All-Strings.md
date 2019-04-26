@@ -5,6 +5,7 @@ Objects, items, weapons, characters, props and logic entities used in levels.
 ai_markup_hlvr
 func_combine_barrier
 func_hlvr_nav_markup
+func_nav_markup_citadel
 hl_prop_vr_hand
 hl_vr_teleport_controller
 hlvr_prop_renderable_glove
@@ -60,6 +61,7 @@ CHandUseController::ForceDropThink
 CInteractionManager
 CMarkupVolumeTagged_AI_HLVR
 CMarkupVolumeTagged_AI_HLVR::CEntityInstanceEntityClass
+CMarkupVolumeTagged_NavCitadel
 CMarkupVolumeTagged_NavHLVR
 ```
 Client
