@@ -1,6 +1,8 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
 ### **hlvr_weapon_crowbar**
+item_hlvr_crafting_currency_small
+
 
 ### 6 Mar 19 (Dota 2)
 
