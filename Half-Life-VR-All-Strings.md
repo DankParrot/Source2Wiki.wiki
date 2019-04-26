@@ -8,6 +8,7 @@ func_hlvr_nav_markup
 hl_prop_vr_hand
 hl_vr_teleport_controller
 hlvr_prop_renderable_glove
+hlvr_weapon_crowbar
 hlvr_weapon_energygun
 hlvr_weapon_pistol
 hlvr_weapon_rapidfire
@@ -16,6 +17,7 @@ hlvr_weapon_shotgun_prototype
 hlvr_weaponmodule_
 hlvr_weaponswitch_controller
 info_hlvr_toner_path_node
+item_hlvr_crafting_currency_small
 item_hlvr_grenade_frag
 item_hlvr_grenade_stun_rapidfire
 item_hlvr_grenade_xen
