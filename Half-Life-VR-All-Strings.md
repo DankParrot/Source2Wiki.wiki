@@ -337,6 +337,18 @@ Launch Arguments
 ```
 -rr_allow_reload
 ```
+game/core/scripts/talker/response_critera.txt
+
+2015 Robot Repair?
+```
+// Question / Answer concepts
+criterion "ConceptTalkAnswer" "Concept" "TLK_ANSWER" required weight 1
+criterion "ConceptTalkQuestion" "Concept" "TLK_QUESTION" required // weight 1 implied
+criterion "ConceptTalkAnswerCitizen" "Concept" "TLK_ANSWER_CIT" required weight 1
+criterion "ConceptTalkQuestionCitizen" "Concept" "TLK_QUESTION_CIT" required 
+criterion "ConceptTalkAnswerVort" "Concept" "TLK_ANSWER_VORT" required weight 1
+criterion "ConceptTalkQuestionVort" "Concept" "TLK_QUESTION_VORT" required 
+```
 dota 2 beta/game/core/tools/help/sndtool_help.txt
 
 2016/12/12
@@ -365,6 +377,7 @@ Command Name | Default Value | Help Text
 ai_melee_radial_flank_max_radius
 crowbar_impact_damage_mass
 ai_show_hull_attacks | | Show AI hull traces for melee attacks. 1 = show them for attacks, 2 = show them for tests.
+hlvr_combine_barrier_cell_spacing
 hlvr_pickup_maxmass | 35
 hlvr_use_pucks | 0
 prop_debug_vr_collision | 0 | Highlights props based on their collision group: COLLISION_GROUP_PROPS(white), COLLISION_GROUP_PROPS_VR_INTERACTIVE_DEBRIS(green), COLLISION_GROUP_PROPS_VR_DEBRIS(red), COLLISION_GROUP_DEBRIS(grey), OTHER(blue)
