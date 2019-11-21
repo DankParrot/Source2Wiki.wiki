@@ -1,4 +1,5 @@
-# Half-Life VR - All Strings
+# Half-Life: Alyx - All Leaked Strings 2016-2019
+# Formerly: Half-Life VR - All Strings
 ## Entities
 Objects, items, weapons, characters, props and logic entities used in levels.
 ```
