@@ -1,5 +1,8 @@
 # Half-Life: Alyx - All Leaked Strings 2016-2019
 # Formerly: Half-Life VR - All Strings
+Trailer is released!
+https://www.youtube.com/watch?v=O2W0N3uKXmo
+https://www.half-life.com/en/alyx
 ## Entities
 Objects, items, weapons, characters, props and logic entities used in levels.
 ```
