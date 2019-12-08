@@ -1,5 +1,85 @@
 ![hlvricon](https://i.imgur.com/Q7ZNTXv.png)
 
+### Half-Life: Alyx - After Announcement
+```
+AE_NPC_START_POWERED_RAGDOLL
+AE_NPC_BECOME_TEMPORARY_RAGDOLL
+AE_BLIND_ZOMBIE_SNIFF 
+AE_ZOMBIE_POPHEADCRAB
+AE_ZOMBIE_TOGGLE_HEAD
+AE_VORTIGAUNT_START_HEAL_GLOW
+AE_VORTIGAUNT_START_HURT_GLOW
+AE_VORTIGAUNT_ZAP_POWERUP
+AE_VORTIGAUNT_ZAP_SHOOT
+AE_HIDE_WEAPON
+```
+
+```
+explosion_behavior
+explosion_buildup
+explosion_delay
+explosion_type
+explosive_damage
+explosive_radius
+```
+
+```
+SHARD_DEBRIS
+SHARD_SOLID
+SHATTERDAMAGE_BULLET
+SHATTERDAMAGE_EXPLOSIVE
+SHATTERDAMAGE_MELEE
+SHATTERDAMAGE_SCRIPT
+SHATTERDAMAGE_THROWN
+SHATTERDRYWALL_CHUNKS
+SHATTERGLASS_BALLISTIC
+SHATTERGLASS_BLUNT
+SHATTERGLASS_EXPLOSIVE
+SHATTERGLASS_PULSE
+SHATTER_DRYWALL
+SHATTER_GLASS
+ShatterDamageCause
+ShatterGlassStressType
+```
+
+```
+props_break_max_pieces
+shatterglass_mass_scale
+break_uniform_burst
+breakable_count
+breakable_model
+breakable_skin
+```
+
+```
+cl_demo_steadycam_blendframes
+cl_demo_steadycam_deflection
+cl_demo_steadycam_enable
+cl_demo_steadycam_radius
+cl_demo_view_offset_left
+```
+
+```java
+hmd_brightness_level(choices) : "HMD Brightness Level" : "0" : "For VR HMD's with backlight brightness control, specifies the brightness level to use." =
+[
+    "-2" : "Dimmest"
+    "-1" : "Dimmer"
+    "0" : "Nominal"
+    "1" : "Bright"
+]
+```
+```java
+@PointClass base(Targetname) iconsprite("editor/haptic_relay.vmat") = haptic_relay :
+"Takes Eventoutput and translates them to a Haptic Event (VR / Controller Target)"
+[
+    Frequency(float) : "Frequency" : "50" : "Frequency of the Haptic pulse (0 - 100)"
+    Amplitude(float) : "Amplitude" : "0.5" : "Amplitude of haptic pulse (0.0 - 1.0)"
+    Duration(float) : "Duration" : "0.1" : "Duration of the haptic pulse in seconds"
+    // Inputs
+    input OnHandEvent(void) : "Trigger the relay with an input that has the player as activator and HandID as value"]
+]
+```
+
 ### **hlvr_weapon_crowbar**
 item_hlvr_crafting_currency_small
 
