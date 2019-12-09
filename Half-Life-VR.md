@@ -68,6 +68,7 @@ hmd_brightness_level(choices) : "HMD Brightness Level" : "0" : "For VR HMD's wit
     "1" : "Bright"
 ]
 ```
+![haptic_relay icon](https://i.imgur.com/4CeoHJE.png)
 ```java
 @PointClass base(Targetname) iconsprite("editor/haptic_relay.vmat") = haptic_relay :
 "Takes Eventoutput and translates them to a Haptic Event (VR / Controller Target)"
