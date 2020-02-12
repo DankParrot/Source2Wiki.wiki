@@ -2,8 +2,12 @@
 # VRAD3 - Distributed Lighting Tool
 
 * [Example Script (.vrad3) And Batch (.cmd) Files](https://gist.github.com/DankParrot/857ad25d27b95daa6f0c1398a500ca0e)
-* Hammer auto-generates .cmd files which run vrad3 with auto-generated .vrad3 script files.
-* All VRAD3 processing takes place in <mod>/_vrad3 folder.
+    * [script.vrad3](https://gist.github.com/DankParrot/857ad25d27b95daa6f0c1398a500ca0e#file-script-vrad3)
+    * [lpv.vrad3](https://gist.github.com/DankParrot/857ad25d27b95daa6f0c1398a500ca0e#file-lpv-vrad3)
+    * [lightmap.cmd](https://gist.github.com/DankParrot/857ad25d27b95daa6f0c1398a500ca0e#file-lightmap-cmd)
+    * [lightprobevolumes.cmd](https://gist.github.com/DankParrot/857ad25d27b95daa6f0c1398a500ca0e#file-lightprobevolumes-cmd)
+* Hammer auto-generates `.cmd` files which run `vrad3.exe` with auto-generated `.vrad3` script files.
+* All VRAD3 processing takes place in `\<mod\>/_vrad3` folder.
 
 ## Parameters
 ```xml
