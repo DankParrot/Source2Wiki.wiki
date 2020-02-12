@@ -7,7 +7,7 @@
     * [lightmap.cmd](https://gist.github.com/DankParrot/857ad25d27b95daa6f0c1398a500ca0e#file-lightmap-cmd)
     * [lightprobevolumes.cmd](https://gist.github.com/DankParrot/857ad25d27b95daa6f0c1398a500ca0e#file-lightprobevolumes-cmd)
 * Hammer auto-generates `.cmd` files which run `vrad3.exe` with auto-generated `.vrad3` script files.
-* All VRAD3 processing takes place in `\<mod\>/_vrad3` folder.
+* All VRAD3 processing takes place in `<mod>/_vrad3` folder.
 
 ## Parameters
 ```xml
