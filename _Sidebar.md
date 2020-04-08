@@ -2,6 +2,7 @@
 * [Home](https://github.com/DankParrot/Source2Wiki/wiki)
 ### Engine 
 * [Entities](Entities)
+* [HL:A Entities](Half-Life-Alyx-Entities)
 * [Shaders](Shaders)
 * [Panorama UI](Panorama-UI)
 
