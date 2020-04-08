@@ -1,4 +1,6 @@
-Half-Life: Alyx
+([Complete List](https://gist.github.com/DankParrot/5c9f57326d4da66e094b2b8cf8b52566))
+
+New Entities Only:
 * ai_attached_item_manager
 * ai_faction_relationship
 * ai_foot_sweep
