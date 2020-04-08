@@ -1,3 +1,5 @@
+[Half-Life: Alyx Entities](Half-Life:-Alyx-Entities)
+
 `base.fgd` (Core)
 - env_clock
 - base_clientui_ent
